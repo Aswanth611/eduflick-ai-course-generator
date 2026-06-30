@@ -1,0 +1,295 @@
+{
+  "userPrompt": "Create a tiered Data Science course with 3 modules. Module 1 must be free (Python Basics) and the remaining modules must be premium (Data Analysis with Pandas and Machine Learning Foundations). Include lessons, learning objectives, tasks, and a quiz in each module.",
+  "generatedCourse": {
+    "courseId": "course-ds-tiered",
+    "title": "Data Science Career Track: Tiered Program",
+    "description": "A comprehensive, tiered path into Data Science. Start with free Python basics, then unlock premium data analysis and machine learning tools.",
+    "category": "Data Science",
+    "difficultyLevel": "Beginner",
+    "duration": "3 weeks",
+    "durationDays": 21,
+    "status": "draft",
+    "modules": [
+      {
+        "moduleId": "mod-python-basics",
+        "title": "Python Basics",
+        "description": "Get started with the language of Data Science. Learn basic syntax, variables, lists, and control flow.",
+        "order": 1,
+        "accessType": "free",
+        "tier": "free",
+        "status": "draft",
+        "lessons": [
+          {
+            "lessonId": "les-python-vars",
+            "title": "Introduction to Python Variables and Data Types",
+            "contentBody": "Python is an interpreted, high-level, general-purpose programming language that is widely used in data science, web development, and automation due to its simple, readable syntax. In Python, variables are used to store data values. Unlike compiled languages like Java or C++, Python has no command for declaring a variable; a variable is created the moment you first assign a value to it. For example, writing `x = 5` creates an integer variable. Python is dynamically typed, meaning you do not need to specify the data type of a variable, and its type can change during execution. Python features several standard built-in data types. Text data is represented by strings (`str`), which are wrapped in single or double quotes. Numeric data includes integers (`int`) for whole numbers and floats (`float`) for decimal values. Boolean data types (`bool`) represent truth values, which can only be `True` or `False`. Additionally, Python offers powerful collection data types, such as lists, which are ordered, mutable sequences of values enclosed in square brackets. Understanding how variables store these data types and how the Python interpreter handles dynamic typing is the first step toward performing calculations, manipulating data, and writing complex logic in data science workflows. Without this fundamental understanding, debugging type mismatch errors or unexpected assignment behaviors during data preparation becomes extremely challenging.",
+            "learningObjectives": [
+              "Create and reassign variables in Python",
+              "Identify core primitive data types: int, float, str, and bool",
+              "Understand how dynamically typed languages differ from statically typed ones"
+            ],
+            "estimatedTime": "15 minutes",
+            "durationMins": 15,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Declare and Inspect Variables",
+                "taskDescription": "Write a short script to declare an integer, float, and string variable, then use the type() function to print their classes.",
+                "taskType": "Coding",
+                "category": "Coding",
+                "xp": 10,
+                "status": "draft"
+              }
+            ],
+            "quiz": null
+          },
+          {
+            "lessonId": "les-python-loops",
+            "title": "Control Flow and Loops in Python",
+            "contentBody": "Control flow structures determine the order in which a program's code is executed. In Python, control flow is managed using conditional statements and loops, relying heavily on indentation to define code blocks instead of curly braces. Conditional execution is handled by `if`, `elif`, and `else` statements. These evaluate a boolean condition; if the condition is `True`, the indented block of code directly beneath it runs. Loops allow you to execute a block of code repeatedly. Python supports two main types of loops: `for` loops and `while` loops. A `for` loop is used to iterate over a sequence, such as a list, tuple, dictionary, or string, executing the code block once for each item in the sequence. For example, `for item in my_list:` allows you to perform operations on each element sequentially. A `while` loop, on the other hand, continues to execute a block of code as long as a specified condition remains `True`. Care must be taken with `while` loops to ensure the condition eventually becomes `False` to prevent infinite loops. By combining conditional checks and loops, developers write flexible scripts that can automate repetitive data processing tasks, validate user inputs, and navigate complex decision-making logic. This logic forms the core of data cleansing pipelines where datasets are audited and modified conditionally row-by-row.",
+            "learningObjectives": [
+              "Write if-elif-else statements to execute conditional operations",
+              "Construct for loops to iterate over Python lists",
+              "Apply while loops correctly while avoiding infinite loops"
+            ],
+            "estimatedTime": "20 minutes",
+            "durationMins": 20,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Filter Numbers with a Loop",
+                "taskDescription": "Write a Python script that iterates through numbers from 1 to 20 and prints only the even numbers using an if statement.",
+                "taskType": "Coding",
+                "category": "Coding",
+                "xp": 15,
+                "status": "draft"
+              }
+            ],
+            "quiz": null
+          }
+        ],
+        "quiz": {
+          "quizId": "quiz-python-basics",
+          "title": "Python Basics Quiz",
+          "passingScore": 80,
+          "status": "draft",
+          "questions": [
+            {
+              "questionText": "What does a variable type in Python do when it is dynamically typed?",
+              "options": [
+                "The developer must declare the variable type explicitly before assignment.",
+                "The variable's data type is determined at runtime based on the value assigned.",
+                "The variable can only store integer and float values.",
+                "The variable cannot change its type after it is first assigned."
+              ],
+              "correctAnswer": "The variable's data type is determined at runtime based on the value assigned.",
+              "correctIndex": 1,
+              "explanation": "Python is dynamically typed, meaning variable types are resolved at runtime and can change as different values are assigned.",
+              "status": "draft"
+            },
+            {
+              "questionText": "What syntax is used in Python to define a block of code under an if statement?",
+              "options": [
+                "Indentation spacing",
+                "Curly braces {}",
+                "Parentheses ()",
+                "The keyword 'end'"
+              ],
+              "correctAnswer": "Indentation spacing",
+              "correctIndex": 0,
+              "explanation": "Python uses indentation (typically 4 spaces) to define code blocks, unlike languages like JavaScript or Java that use curly braces.",
+              "status": "draft"
+            }
+          ]
+        }
+      },
+      {
+        "moduleId": "mod-pandas-analysis",
+        "title": "Data Analysis with Pandas",
+        "description": "Learn to load, clean, filter, and aggregate tabular datasets using the Pandas library.",
+        "order": 2,
+        "accessType": "premium",
+        "tier": "premium",
+        "status": "draft",
+        "lessons": [
+          {
+            "lessonId": "les-pandas-dataframes",
+            "title": "Introduction to Pandas DataFrames",
+            "contentBody": "Pandas is an open-source library that provides high-performance, easy-to-use data structures and data analysis tools for Python. The core data structure in Pandas is the DataFrame, which represents a two-dimensional, tabular data structure with labeled axes (rows and columns). You can think of a DataFrame as a spreadsheet or a SQL table. Each column in a DataFrame is a Series object, which is a one-dimensional labeled array capable of holding any data type. DataFrames can be created from various inputs, such as Python dictionaries, lists, or directly by reading external files like CSVs, Excel spreadsheets, or SQL databases using functions like `pd.read_csv()`. Once loaded, Pandas provides a wealth of built-in methods to inspect and explore the data. For instance, `df.head()` displays the first five rows of the DataFrame, while `df.info()` provides a summary of column data types, non-null counts, and memory usage. Additionally, `df.describe()` generates descriptive statistics for numerical columns, including mean, standard deviation, and percentiles. Mastering the DataFrame structure is essential for data cleaning, preprocessing, and exploratory data analysis, as it serves as the primary canvas for data scientists to manipulate data before feeding it into machine learning models. Consequently, the DataFrame is the most ubiquitous data structure in tabular statistical computing, acting as the bridge between raw data storage and machine learning engines.",
+            "learningObjectives": [
+              "Describe the structure of a Pandas DataFrame and Series",
+              "Load data from a CSV file into a Pandas DataFrame",
+              "Use methods like head(), info(), and describe() to inspect a new dataset"
+            ],
+            "estimatedTime": "25 minutes",
+            "durationMins": 25,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Load and Describe a Dataset",
+                "taskDescription": "Load a sample CSV file using Pandas and print its summary statistics using the describe() method.",
+                "taskType": "Coding",
+                "category": "Coding",
+                "xp": 20,
+                "status": "draft"
+              }
+            ],
+            "quiz": null
+          },
+          {
+            "lessonId": "les-pandas-filtering",
+            "title": "Filtering and Aggregating Data",
+            "contentBody": "Filtering and aggregating data are fundamental operations in data analysis that allow you to extract insights and summarize large datasets. Filtering involves selecting a subset of rows based on specific conditions. In Pandas, this is commonly achieved using boolean indexing. For example, writing `df[df['age'] > 30]` returns a new DataFrame containing only the rows where the values in the 'age' column exceed thirty. You can combine multiple criteria using logical operators like `&` (and) and `|` (or), making sure to wrap each condition in parentheses. Aggregation involves summarizing data by grouping rows that share a common attribute and applying statistical functions to them. This is performed using the `groupby()` method. For instance, `df.groupby('category')['sales'].sum()` groups the dataset by the 'category' column and calculates the total sales for each group. Pandas supports a wide range of aggregation functions, including `mean()`, `median()`, `count()`, and `std()`. You can also apply multiple aggregations simultaneously using the `agg()` method. By filtering out irrelevant data and grouping key variables, analysts can transform raw, granular datasets into structured, high-level summaries that highlight key trends and business performance metrics. These logical constructs are standard across analytical platforms, enabling complex database-style operations directly within Python scripts. Understanding how to perform these operations efficiently allows you to handle real-world datasets with millions of rows without memory issues.",
+            "learningObjectives": [
+              "Filter DataFrame rows using conditional boolean indices",
+              "Use groupby() to partition data by category columns",
+              "Apply aggregation statistics like sum, mean, and count to grouped data"
+            ],
+            "estimatedTime": "25 minutes",
+            "durationMins": 25,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Perform Groupby Aggregation",
+                "taskDescription": "Given a sales DataFrame, group the data by 'region' and calculate both the average and total sales for each region.",
+                "taskType": "Coding",
+                "category": "Coding",
+                "xp": 25,
+                "status": "draft"
+              }
+            ],
+            "quiz": null
+          }
+        ],
+        "quiz": {
+          "quizId": "quiz-pandas",
+          "title": "Pandas Data Analysis Quiz",
+          "passingScore": 80,
+          "status": "draft",
+          "questions": [
+            {
+              "questionText": "What does a Pandas DataFrame represent?",
+              "options": [
+                "A one-dimensional labeled array.",
+                "A two-dimensional, tabular data structure with labeled rows and columns.",
+                "A hierarchical tree data structure.",
+                "A multi-dimensional matrix of complex numbers."
+              ],
+              "correctAnswer": "A two-dimensional, tabular data structure with labeled rows and columns.",
+              "correctIndex": 1,
+              "explanation": "A DataFrame is a 2D labeled data structure representing rows and columns, similar to a spreadsheet or SQL table. A Series represents a 1D array.",
+              "status": "draft"
+            },
+            {
+              "questionText": "Which operator is used to perform an 'and' operation when combining filters in Pandas?",
+              "options": [
+                "and",
+                "&&",
+                "&",
+                "|"
+              ],
+              "correctAnswer": "&",
+              "correctIndex": 2,
+              "explanation": "Pandas uses bitwise operators for element-wise boolean operations: '&' for and, '|' for or, and '~' for not.",
+              "status": "draft"
+            }
+          ]
+        }
+      },
+      {
+        "moduleId": "mod-ml-foundations",
+        "title": "Machine Learning Foundations",
+        "description": "Understand basic statistical learning models starting with linear regression and model evaluation metrics.",
+        "order": 3,
+        "accessType": "premium",
+        "tier": "premium",
+        "status": "draft",
+        "lessons": [
+          {
+            "lessonId": "les-linear-regression",
+            "title": "Linear Regression Concepts",
+            "contentBody": "Linear regression is one of the most fundamental and widely used algorithms in supervised machine learning and statistics. It is used to model the relationship between a dependent variable (the target value you want to predict) and one or more independent variables (the features). When there is only one feature, it is called simple linear regression; when there are multiple features, it is called multiple linear regression. The goal of linear regression is to find a line of best fit—known as the regression line—that mathematically describes how the target changes as the features change. The equation of the regression line is represented as `y = mx + b` for simple regression, where `m` is the slope (or weight) and `b` is the y-intercept (or bias). The algorithm calculates these weights by minimizing the difference between the predicted values and the actual target values in the training dataset. The standard method used to find the best-fitting line is Ordinary Least Squares (OLS), which minimizes the sum of the squared residuals (errors). Linear regression assumes a linear relationship between inputs and outputs, and is highly valued for its simplicity, speed, and ease of interpretation. Because of its mathematical transparency and low computational demands, it serves as the baseline model against which more complex machine learning models are compared.",
+            "learningObjectives": [
+              "Understand the mathematical equation of a simple linear regression model",
+              "Define the role of slope and intercept weights in linear predictions",
+              "Describe how Ordinary Least Squares (OLS) calculates the best fit line"
+            ],
+            "estimatedTime": "20 minutes",
+            "durationMins": 20,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Calculate Residual Errors",
+                "taskDescription": "Given a small set of actual and predicted values, calculate their individual errors and the sum of squared errors manually.",
+                "description": "Given a small set of actual and predicted values, calculate their individual errors and the sum of squared errors manually.",
+                "taskType": "Practice",
+                "category": "Practice",
+                "xp": 15,
+                "status": "draft"
+              }
+            ],
+            "quiz": null
+          },
+          {
+            "lessonId": "les-model-evaluation",
+            "title": "Evaluating Model Performance",
+            "contentBody": "Once a machine learning model is trained, it is crucial to evaluate its performance on unseen data to understand how well it generalizes. For regression models like linear regression, evaluation metrics focus on measuring the distance between the model's predictions and the actual target values. The three most common metrics are Mean Absolute Error (MAE), Mean Squared Error (MSE), and Root Mean Squared Error (RMSE). MAE is the average of the absolute differences between predictions and actual values, representing the average error magnitude in the same units as the target. MSE calculates the average of the squared errors; because it squares the errors, it penalizes larger errors more heavily, making it sensitive to outliers. RMSE is the square root of MSE, bringing the metric back to the original units of the target for easier interpretation. Another important metric is the R-squared (coefficient of determination), which measures the proportion of variance in the dependent variable that is predictable from the independent variables. R-squared ranges from 0 to 1, where 1 indicates perfect prediction. By analyzing these evaluation metrics, data scientists can compare different models, identify underfitting or overfitting, and tune model parameters to achieve optimal predictive performance. Selecting the correct metrics depends on the specific project goals, as some applications require minimizing extreme errors while others prioritize overall average deviation.",
+            "learningObjectives": [
+              "Differentiate between MAE, MSE, and RMSE evaluation metrics",
+              "Explain how MSE penalizes outliers and large errors compared to MAE",
+              "Interpret R-squared values in the context of predictive accuracy"
+            ],
+            "estimatedTime": "25 minutes",
+            "durationMins": 25,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Implement MAE and MSE in Python",
+                "taskDescription": "Write simple functions in Python to compute the Mean Absolute Error and Mean Squared Error for two numpy arrays without using libraries.",
+                "taskType": "Coding",
+                "category": "Coding",
+                "xp": 25,
+                "status": "draft"
+              }
+            ],
+            "quiz": null
+          }
+        ],
+        "quiz": {
+          "quizId": "quiz-ml-evaluation",
+          "title": "ML Evaluation Quiz",
+          "passingScore": 80,
+          "status": "draft",
+          "questions": [
+            {
+              "questionText": "What does Ordinary Least Squares (OLS) attempt to minimize?",
+              "options": [
+                "The sum of absolute values of the residuals.",
+                "The sum of squared differences between predictions and actual targets.",
+                "The number of independent features in the model.",
+                "The slope of the regression line."
+              ],
+              "correctAnswer": "The sum of squared differences between predictions and actual targets.",
+              "correctIndex": 1,
+              "explanation": "OLS finds the best fit line by minimizing the sum of the squared residuals (the vertical distances between data points and the line).",
+              "status": "draft"
+            },
+            {
+              "questionText": "Which error metric is measured in the same units as the target variable but penalizes large errors heavily by squaring them?",
+              "options": [
+                "Mean Absolute Error (MAE)",
+                "Mean Squared Error (MSE)",
+                "Root Mean Squared Error (RMSE)",
+                "R-squared"
+              ],
+              "correctAnswer": "Root Mean Squared Error (RMSE)",
+              "correctIndex": 2,
+              "explanation": "RMSE is the square root of MSE, which puts the metric back in the original scale units, but because it is based on MSE, it still heavily penalizes large errors.",
+              "status": "draft"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

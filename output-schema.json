@@ -1,0 +1,384 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AICourseGeneratorOutputSchema",
+  "description": "Schema for the AI-generated course outputs for the EduFlick Admin AI Course Generator.",
+  "type": "object",
+  "required": [
+    "userPrompt",
+    "generatedCourse"
+  ],
+  "properties": {
+    "userPrompt": {
+      "type": "string",
+      "description": "The exact English prompt entered by the admin. Required. Datatype: string."
+    },
+    "generatedCourse": {
+      "type": "object",
+      "description": "The AI-generated course draft object. Required. Datatype: object.",
+      "required": [
+        "courseId",
+        "title",
+        "description",
+        "category",
+        "difficultyLevel",
+        "duration",
+        "durationDays",
+        "modules",
+        "status"
+      ],
+      "properties": {
+        "courseId": {
+          "type": "string",
+          "description": "Unique identifier for the course. Required. Datatype: string."
+        },
+        "title": {
+          "type": "string",
+          "description": "The title of the course. Required. Datatype: string."
+        },
+        "description": {
+          "type": "string",
+          "description": "A comprehensive summary of the course content. Required. Datatype: string."
+        },
+        "category": {
+          "type": "string",
+          "description": "The subject category of the course. Required. Datatype: string."
+        },
+        "difficultyLevel": {
+          "type": "string",
+          "description": "The intended experience level (e.g., 'Beginner', 'Intermediate', 'Advanced'). Required. Datatype: string."
+        },
+        "duration": {
+          "type": "string",
+          "description": "Human-readable course duration (e.g., '3 weeks'). Required. Datatype: string."
+        },
+        "durationDays": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Course duration in days. Required. Datatype: integer."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["draft"],
+          "description": "The publication status of the course. Must always be 'draft'. Required. Datatype: string."
+        },
+        "modules": {
+          "type": "array",
+          "description": "List of modules in the course. Required. Datatype: array.",
+          "items": {
+            "type": "object",
+            "required": [
+              "moduleId",
+              "title",
+              "description",
+              "order",
+              "accessType",
+              "tier",
+              "lessons",
+              "quiz",
+              "status"
+            ],
+            "properties": {
+              "moduleId": {
+                "type": "string",
+                "description": "Unique identifier for the module. Required. Datatype: string."
+              },
+              "title": {
+                "type": "string",
+                "description": "Title of the module. Required. Datatype: string."
+              },
+              "description": {
+                "type": "string",
+                "description": "Summary of the module's learning goals. Required. Datatype: string."
+              },
+              "order": {
+                "type": "integer",
+                "description": "The display sequence number of the module. Required. Datatype: integer."
+              },
+              "accessType": {
+                "type": "string",
+                "enum": ["free", "premium"],
+                "description": "Access tier for the module. Required. Datatype: string."
+              },
+              "tier": {
+                "type": "string",
+                "enum": ["free", "premium"],
+                "description": "Access tier for the module. Required. Datatype: string."
+              },
+              "status": {
+                "type": "string",
+                "enum": ["draft"],
+                "description": "The publication status of the module. Must always be 'draft'. Required. Datatype: string."
+              },
+              "lessons": {
+                "type": "array",
+                "description": "List of lessons in the module. Required. Datatype: array.",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "lessonId",
+                    "title",
+                    "contentBody",
+                    "learningObjectives",
+                    "estimatedTime",
+                    "durationMins",
+                    "tasks",
+                    "status"
+                  ],
+                  "properties": {
+                    "lessonId": {
+                      "type": "string",
+                      "description": "Unique identifier for the lesson. Required. Datatype: string."
+                    },
+                    "title": {
+                      "type": "string",
+                      "description": "Title of the lesson. Required. Datatype: string."
+                    },
+                    "contentBody": {
+                      "type": "string",
+                      "description": "Detailed lesson body content in markdown. Must be between 200 and 400 words. Required. Datatype: string."
+                    },
+                    "learningObjectives": {
+                      "type": "array",
+                      "description": "What students will learn in this lesson. Required. Datatype: array of strings.",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "estimatedTime": {
+                      "type": "string",
+                      "description": "Human-readable estimated time (e.g., '15 minutes'). Required. Datatype: string."
+                    },
+                    "durationMins": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "description": "Estimated lesson duration in minutes. Required. Datatype: integer."
+                    },
+                    "status": {
+                      "type": "string",
+                      "enum": ["draft"],
+                      "description": "The publication status of the lesson. Must always be 'draft'. Required. Datatype: string."
+                    },
+                    "tasks": {
+                      "type": "array",
+                      "description": "Tasks or exercises associated with this lesson. Required. Datatype: array.",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "taskTitle",
+                          "taskDescription",
+                          "taskType",
+                          "category",
+                          "xp",
+                          "status"
+                        ],
+                        "properties": {
+                          "taskTitle": {
+                            "type": "string",
+                            "description": "Title of the task. Required. Datatype: string."
+                          },
+                          "taskDescription": {
+                            "type": "string",
+                            "description": "Instructions for the task. Required. Datatype: string."
+                          },
+                          "taskType": {
+                            "type": "string",
+                            "enum": ["Reading", "Coding", "Practice"],
+                            "description": "Type of task. Required. Datatype: string."
+                          },
+                          "category": {
+                            "type": "string",
+                            "enum": ["Reading", "Coding", "Practice"],
+                            "description": "Category of task. Required. Datatype: string."
+                          },
+                          "xp": {
+                            "type": "integer",
+                            "minimum": 5,
+                            "maximum": 30,
+                            "description": "Experience points awarded for completion. Must be between 5 and 30. Required. Datatype: integer."
+                          },
+                          "status": {
+                            "type": "string",
+                            "enum": ["draft"],
+                            "description": "Publication status. Must be 'draft'. Required. Datatype: string."
+                          }
+                        }
+                      }
+                    },
+                    "quiz": {
+                      "type": [
+                        "object",
+                        "null"
+                      ],
+                      "description": "An optional quiz associated directly with the lesson. Required (can be null). Datatype: object or null.",
+                      "properties": {
+                        "quizId": {
+                          "type": "string",
+                          "description": "Unique identifier for the quiz. Required. Datatype: string."
+                        },
+                        "title": {
+                          "type": "string",
+                          "description": "Title of the quiz. Required. Datatype: string."
+                        },
+                        "passingScore": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 100,
+                          "description": "Passing score percentage. Required. Datatype: integer."
+                        },
+                        "questions": {
+                          "type": "array",
+                          "description": "List of questions. Required. Datatype: array.",
+                          "items": {
+                            "type": "object",
+                            "required": [
+                              "questionText",
+                              "options",
+                              "correctAnswer",
+                              "correctIndex",
+                              "explanation",
+                              "status"
+                            ],
+                            "properties": {
+                              "questionText": {
+                                "type": "string",
+                                "description": "The text of the question. Required. Datatype: string."
+                              },
+                              "options": {
+                                "type": "array",
+                                "minItems": 4,
+                                "maxItems": 4,
+                                "description": "Exactly four answer options. Required. Datatype: array of 4 strings.",
+                                "items": {
+                                  "type": "string"
+                                }
+                              },
+                              "correctAnswer": {
+                                "type": "string",
+                                "description": "The exact string content of the correct answer option. Required. Datatype: string."
+                              },
+                              "correctIndex": {
+                                "type": "integer",
+                                "minimum": 0,
+                                "maximum": 3,
+                                "description": "The zero-based index (0-3) of the correct answer. Required. Datatype: integer."
+                              },
+                              "explanation": {
+                                "type": "string",
+                                "description": "Explanation of why the correct answer is correct. Required. Datatype: string."
+                              },
+                              "status": {
+                                "type": "string",
+                                "enum": ["draft"],
+                                "description": "Publication status. Must be 'draft'. Required. Datatype: string."
+                              }
+                            }
+                          }
+                        },
+                        "status": {
+                          "type": "string",
+                          "enum": ["draft"],
+                          "description": "Publication status. Must be 'draft'. Required. Datatype: string."
+                        }
+                      },
+                      "required": [
+                        "quizId",
+                        "title",
+                        "passingScore",
+                        "questions",
+                        "status"
+                      ]
+                    }
+                  }
+                }
+              },
+              "quiz": {
+                "type": [
+                  "object",
+                  "null"
+                ],
+                "description": "An optional quiz associated with the module. Required (can be null). Datatype: object or null.",
+                "properties": {
+                  "quizId": {
+                    "type": "string",
+                    "description": "Unique identifier for the quiz. Required. Datatype: string."
+                  },
+                  "title": {
+                    "type": "string",
+                    "description": "Title of the quiz. Required. Datatype: string."
+                  },
+                  "passingScore": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 100,
+                    "description": "Passing score percentage. Required. Datatype: integer."
+                  },
+                  "questions": {
+                    "type": "array",
+                    "description": "List of questions. Required. Datatype: array.",
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "questionText",
+                        "options",
+                        "correctAnswer",
+                        "correctIndex",
+                        "explanation",
+                        "status"
+                      ],
+                      "properties": {
+                        "questionText": {
+                          "type": "string",
+                          "description": "The text of the question. Required. Datatype: string."
+                        },
+                        "options": {
+                          "type": "array",
+                          "minItems": 4,
+                          "maxItems": 4,
+                          "description": "Exactly four answer options. Required. Datatype: array of 4 strings.",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "correctAnswer": {
+                          "type": "string",
+                          "description": "The exact string content of the correct answer option. Required. Datatype: string."
+                        },
+                        "correctIndex": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 3,
+                          "description": "The zero-based index (0-3) of the correct answer. Required. Datatype: integer."
+                        },
+                        "explanation": {
+                          "type": "string",
+                          "description": "Explanation of why the correct answer is correct. Required. Datatype: string."
+                        },
+                        "status": {
+                          "type": "string",
+                          "enum": ["draft"],
+                          "description": "Publication status. Must be 'draft'. Required. Datatype: string."
+                        }
+                      }
+                    }
+                  },
+                  "status": {
+                    "type": "string",
+                    "enum": ["draft"],
+                    "description": "Publication status. Must be 'draft'. Required. Datatype: string."
+                  }
+                },
+                "required": [
+                  "quizId",
+                  "title",
+                  "passingScore",
+                  "questions",
+                  "status"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "userPrompt": "Create a standalone JavaScript quiz for beginners covering variables, functions, arrays, objects, and DOM basics with exactly 5 questions.",
+  "generatedCourse": {
+    "courseId": "course-js-quiz",
+    "title": "JavaScript Basics Quiz Course",
+    "description": "A standalone evaluation designed to test the basic understanding of JavaScript syntax and DOM interaction.",
+    "category": "Programming",
+    "difficultyLevel": "Beginner",
+    "duration": "1 day",
+    "durationDays": 1,
+    "status": "draft",
+    "modules": [
+      {
+        "moduleId": "mod-js-quiz-only",
+        "title": "JavaScript Evaluation",
+        "description": "Evaluation module containing the JavaScript syntax quiz.",
+        "order": 1,
+        "accessType": "free",
+        "tier": "free",
+        "status": "draft",
+        "lessons": [],
+        "quiz": {
+          "quizId": "quiz-js-fundamentals",
+          "title": "JavaScript Fundamentals Standalone Quiz",
+          "passingScore": 80,
+          "status": "draft",
+          "questions": [
+            {
+              "questionText": "What is the difference between const and let declarations in JavaScript?",
+              "options": [
+                "let allows you to declare global variables, whereas const only creates block-scoped variables.",
+                "const creates a variable that cannot be reassigned a new value, while let variables can be reassigned.",
+                "const variables are hoisted to the top of the file, while let variables are not hoisted.",
+                "let variables are stored in stack memory, whereas const variables are stored in heap memory."
+              ],
+              "correctAnswer": "const creates a variable that cannot be reassigned a new value, while let variables can be reassigned.",
+              "correctIndex": 1,
+              "explanation": "const is used to declare variables that cannot be reassigned a new value. let variables can be reassigned. Both const and let are block-scoped, and neither allows access before initialization.",
+              "status": "draft"
+            },
+            {
+              "questionText": "What does the following JavaScript code output?\n\nfunction greet(name) {\n  return 'Hello ' + name;\n}\nconsole.log(greet());",
+              "options": [
+                "Hello name",
+                "Hello undefined",
+                "Hello",
+                "It throws a ReferenceError."
+              ],
+              "correctAnswer": "Hello undefined",
+              "correctIndex": 1,
+              "explanation": "If a function parameter is not provided when the function is invoked, its value defaults to undefined. Therefore, name is undefined, and string concatenation yields 'Hello undefined'.",
+              "status": "draft"
+            },
+            {
+              "questionText": "Which of the following array methods modifies the original array by removing the last element?",
+              "options": [
+                "pop()",
+                "shift()",
+                "slice()",
+                "push()"
+              ],
+              "correctAnswer": "pop()",
+              "correctIndex": 0,
+              "explanation": "The pop() method removes the last element from an array and returns that element, directly mutating the original array. shift() removes the first element, push() adds elements, and slice() returns a copy without modifying the original array.",
+              "status": "draft"
+            },
+            {
+              "questionText": "Given the object const user = { name: \"Alice\", age: 25 };, how can you access the value of the name property?",
+              "options": [
+                "user.get('name')",
+                "user(name)",
+                "user['name']",
+                "user->name"
+              ],
+              "correctAnswer": "user['name']",
+              "correctIndex": 2,
+              "explanation": "Object properties in JavaScript can be accessed using either dot notation (user.name) or bracket notation (user['name']). Methods like .get() are used for Map objects, not plain JavaScript objects.",
+              "status": "draft"
+            },
+            {
+              "questionText": "Which method is used to select an HTML element by its unique ID attribute in the DOM?",
+              "options": [
+                "document.getElementByTagName('id')",
+                "document.getElementById('id')",
+                "document.querySelector('.id')",
+                "document.selectById('id')"
+              ],
+              "correctAnswer": "document.getElementById('id')",
+              "correctIndex": 1,
+              "explanation": "document.getElementById('id') is the standard DOM method to select an element by its ID. Note that it is singular 'Element', unlike elements by tag or class name. document.querySelector('#id') is also valid, but querySelector('.id') selects by class.",
+              "status": "draft"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "userPrompt": "Create a beginner web development course focusing on HTML and CSS fundamentals, with 2 modules, each containing 3 lessons, including quizzes and tasks.",
+  "generatedCourse": {
+    "courseId": "course-webdev-101",
+    "title": "Introduction to Web Development: HTML and CSS",
+    "description": "Learn the foundational building blocks of the web. This course takes you from zero programming experience to building and styling your first responsive web pages using HTML5 and CSS3.",
+    "category": "Web Development",
+    "difficultyLevel": "Beginner",
+    "duration": "2 weeks",
+    "durationDays": 14,
+    "status": "draft",
+    "modules": [
+      {
+        "moduleId": "mod-html-fundamentals",
+        "title": "HTML Fundamentals",
+        "description": "Master the structure of the web. Learn how to use tags, elements, and attributes to structure text, links, images, and documents.",
+        "order": 1,
+        "accessType": "free",
+        "tier": "free",
+        "status": "draft",
+        "lessons": [
+          {
+            "lessonId": "les-intro-html",
+            "title": "Introduction to HTML",
+            "contentBody": "HyperText Markup Language (HTML) is the standard markup language used to create the structure of web pages. It was created by Tim Berners-Lee in 1991 to allow researchers to share documents. HTML acts as the skeleton of a website, defining where text, images, videos, and other elements should appear. When you visit a website, your web browser reads HTML documents and renders them into a visual format. HTML consists of a series of elements that wrap around content to make it appear in a certain way. For example, wrapping text in paragraph tags makes it a paragraph. HTML is not a programming language; it is a markup language, meaning it does not have logic, variables, or functions. Instead, it uses tags to annotate text so that browsers understand its semantic meaning. A typical HTML file starts with a document type declaration, `<!DOCTYPE html>`, which tells the browser to parse the page using the latest HTML5 standard. Below this declaration is the `<html>` root element, which wraps all the content on the page. Inside the root element, the document is divided into two primary sections: the `<head>` and the `<body>`. The `<head>` section contains metadata about the page, such as its title, character set encoding, and links to external files like stylesheets. This metadata is not displayed directly on the webpage. The `<body>` section contains all the visible content, such as headings, paragraphs, lists, links, and media. Understanding this basic structure is crucial for any aspiring web developer, as every single page on the internet relies on these foundational building blocks to present content to users.",
+            "learningObjectives": [
+              "Understand the role of HTML in web development",
+              "Describe the difference between markup languages and programming languages",
+              "Identify the purpose of <!DOCTYPE html>, <html>, <head>, and <body> elements"
+            ],
+            "estimatedTime": "20 minutes",
+            "durationMins": 20,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Read HTML History",
+                "taskDescription": "Read the provided text and research Tim Berners-Lee's original 1991 HTML proposal to understand the evolution of the web.",
+                "taskType": "Reading",
+                "category": "Reading",
+                "xp": 10,
+                "status": "draft"
+              }
+            ]
+          },
+          {
+            "lessonId": "les-elements-attributes",
+            "title": "HTML Elements and Attributes",
+            "contentBody": "HTML elements are the individual building blocks of a webpage, and they are defined by tags. A typical element consists of a start tag, content, and an end tag. For example, in `<p>This is a paragraph.</p>`, `<p>` is the start tag, the text is the content, and `</p>` is the end tag. The forward slash in the end tag indicates where the element terminates. Some HTML elements are self-closing or empty, meaning they do not wrap around content and do not have an end tag. Examples include the image tag `<img>` and the line break tag `<br>`. These elements often rely heavily on attributes to function. Attributes provide additional information about an element and are always specified in the start tag. They typically appear as name-value pairs, such as `name=\"value\"`. For instance, the anchor tag `<a>` uses the `href` attribute to define the destination URL of a link, like `<a href=\"https://example.com\">Visit Example</a>`. In this case, `href` is the attribute name and the URL is the value. Another common example is the image tag, which uses the `src` attribute to specify the image file path and the `alt` attribute to provide alternative description text for visually impaired users. Other global attributes, like `id` and `class`, are used to identify elements uniquely or group them for styling and scripting purposes. By combining different elements and attributes, developers can build complex document hierarchies that search engines and screen readers can easily interpret, making accessibility a key priority when selecting tags.",
+            "learningObjectives": [
+              "Distinguish between opening tags, closing tags, and self-closing elements",
+              "Define the role of attributes in modifying HTML tags",
+              "Demonstrate proper syntax for adding images and hyperlinks using HTML attributes"
+            ],
+            "estimatedTime": "25 minutes",
+            "durationMins": 25,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Write Your First HTML Link",
+                "taskDescription": "Create an anchor element pointing to 'https://www.wikipedia.org' with a descriptive title attribute.",
+                "taskType": "Coding",
+                "category": "Coding",
+                "xp": 15,
+                "status": "draft"
+              }
+            ]
+          },
+          {
+            "lessonId": "les-creating-pages",
+            "title": "Building Web Pages",
+            "contentBody": "Creating a complete web page involves organizing elements into a logical structure and saving the document with an `.html` extension. When building a page, developers use semantic HTML tags, which carry meaning about the content they enclose rather than just describing its appearance. Semantic elements include `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, and `<footer>`. Using these tags improves both search engine optimization (SEO) and web accessibility. A typical development workflow begins with setting up the directory structure, creating an `index.html` file (which is the default homepage file named by convention), and writing the core structure. Within the `<body>` of the page, headings are structured hierarchically using `<h1>` through `<h6>` tags, where `<h1>` represents the most important heading on the page and should only be used once. Paragraphs are wrapped in `<p>` tags, and structured lists are created using unordered `<ul>` or ordered `<ol>` tags, with individual items enclosed in `<li>` tags. To make the page interactive, developers insert links using the anchor tag and embed visual content with the image tag. Browsers read this code sequentially from top to bottom, building the Document Object Model (DOM) to display the page layout. By strictly separating content and structure in HTML from presentation in CSS, developers ensure that their web pages are maintainable, efficient, and compatible across all modern devices and screen sizes.",
+            "learningObjectives": [
+              "Create a valid standalone HTML document containing proper head and body tags",
+              "Structure page layout using semantic elements like header, main, and footer",
+              "Use lists, headings, and paragraphs to create formatted text outlines"
+            ],
+            "estimatedTime": "30 minutes",
+            "durationMins": 30,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Build a Basic Profile Page",
+                "taskDescription": "Build a complete standalone 'index.html' file representing a personal profile page. It must include an h1 heading, an image, a semantic main section, and a list of hobbies.",
+                "taskType": "Practice",
+                "category": "Practice",
+                "xp": 25,
+                "status": "draft"
+              }
+            ]
+          }
+        ],
+        "quiz": {
+          "quizId": "quiz-html-basics",
+          "title": "HTML Fundamentals Quiz",
+          "passingScore": 80,
+          "status": "draft",
+          "questions": [
+            {
+              "questionText": "What does HTML stand for?",
+              "options": [
+                "HyperText Markup Language",
+                "HighText Machine Language",
+                "HyperText Markdown Language",
+                "Hyperlink Text Management Language"
+              ],
+              "correctAnswer": "HyperText Markup Language",
+              "correctIndex": 0,
+              "explanation": "HTML stands for HyperText Markup Language. It is a standard markup language used to structure pages on the web.",
+              "status": "draft"
+            },
+            {
+              "questionText": "Which element represents the root of an HTML document, enclosing all other elements?",
+              "options": [
+                "<body>",
+                "<head>",
+                "<html>",
+                "<!DOCTYPE html>"
+              ],
+              "correctAnswer": "<html>",
+              "correctIndex": 2,
+              "explanation": "The <html> element is the root element that wraps all content on the page. <!DOCTYPE html> is a declaration, not an element, while <head> and <body> are children of <html>.",
+              "status": "draft"
+            },
+            {
+              "questionText": "How do you define a hyperlink in HTML?",
+              "options": [
+                "<link href=\"url\">",
+                "<a href=\"url\">Link Text</a>",
+                "<hyperlink src=\"url\">",
+                "<a src=\"url\">Link Text</a>"
+              ],
+              "correctAnswer": "<a href=\"url\">Link Text</a>",
+              "correctIndex": 1,
+              "explanation": "Hyperlinks are defined using the anchor tag <a> with the 'href' attribute. The '<link>' tag is used to reference external resources like stylesheets, and 'src' is used for images and scripts.",
+              "status": "draft"
+            }
+          ]
+        }
+      },
+      {
+        "moduleId": "mod-css-fundamentals",
+        "title": "CSS Fundamentals",
+        "description": "Transform boring text into beautiful designs. Learn how to style elements, structure page layouts, and create modern responsive designs.",
+        "order": 2,
+        "accessType": "premium",
+        "tier": "premium",
+        "status": "draft",
+        "lessons": [
+          {
+            "lessonId": "les-css-basics",
+            "title": "CSS Basics",
+            "contentBody": "Cascading Style Sheets (CSS) is the language used to style and design the visual presentation of HTML documents. While HTML provides the structural skeleton of a web page, CSS controls its appearance, including colors, fonts, spacing, and positioning. CSS works by associating style rules with HTML elements. A CSS rule consists of a selector and a declaration block. The selector points to the HTML element you want to style, while the declaration block contains one or more declarations separated by semicolons. Each declaration includes a property name and a value, separated by a colon. For example, the rule `p { color: blue; font-size: 16px; }` targets all paragraph elements, changing their text color to blue and font size to 16 pixels. There are three ways to apply CSS to HTML: inline, internal, and external. Inline CSS applies styles directly to an element using the `style` attribute, but it is hard to maintain. Internal CSS is written inside `<style>` tags in the HTML `<head>`. External CSS is the industry standard; it writes styles in a separate stylesheet (e.g., `styles.css`) and links it in the HTML document using the `<link>` tag. The term 'cascading' refers to the rules that browsers use to resolve conflicts when multiple styles apply to the same element. These rules depend on specificity, source order, and inheritance, ensuring that more specific selectors override general ones. Mastering selectors and the cascade is the first step to creating visually appealing and maintainable websites.",
+            "learningObjectives": [
+              "Explain how CSS separates presentation from structure",
+              "Identify the components of a CSS rule: selectors, properties, and values",
+              "Compare external, internal, and inline styles and describe when to use each"
+            ],
+            "estimatedTime": "25 minutes",
+            "durationMins": 25,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Connect an External Stylesheet",
+                "taskDescription": "Create a new file named 'styles.css' and write a rule to change the background-color of the body. Link it inside your HTML head element.",
+                "taskType": "Coding",
+                "category": "Coding",
+                "xp": 15,
+                "status": "draft"
+              }
+            ]
+          },
+          {
+            "lessonId": "les-layout-responsive",
+            "title": "Layout and Responsive Design",
+            "contentBody": "Layout and responsive design are critical aspects of modern CSS that ensure web pages look good on all devices, from mobile screens to large desktop monitors. Historically, web layouts were built using tables or floats, which were difficult to manage. Today, CSS offers powerful layout models: CSS Grid and Flexbox. Flexbox, or the Flexible Box Layout, is a one-dimensional model designed for laying out items in a single row or column. It excels at distributing space and aligning items dynamically. CSS Grid is a two-dimensional layout system that handles both rows and columns, making it ideal for complex page layouts. Responsive design goes hand-in-hand with these models. The primary tool for responsive web design is the media query. Media queries allow developers to apply different CSS rules depending on the characteristics of the user's device, such as its viewport width. For example, a media query like `@media (max-width: 600px)` can change a three-column desktop grid into a single-column layout for mobile users. Responsive design also relies on relative units, such as percentages, `em`, `rem`, `vw` (viewport width), and `vh` (viewport height), rather than fixed pixel dimensions. By using fluid grids, flexible images, and media queries, developers create sites that automatically adapt to any screen size, providing a seamless user experience across the modern ecosystem.",
+            "learningObjectives": [
+              "Differentiate between CSS Grid (2D) and Flexbox (1D) layout models",
+              "Write basic media queries to modify layouts for mobile devices",
+              "Understand the importance of relative units (em, rem, %) over absolute units (px)"
+            ],
+            "estimatedTime": "30 minutes",
+            "durationMins": 30,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Read Flexbox Guide",
+                "taskDescription": "Read the standard web documentation on Flexbox properties, specifically focusing on flex-direction, justify-content, and align-items.",
+                "taskType": "Reading",
+                "category": "Reading",
+                "xp": 10,
+                "status": "draft"
+              }
+            ]
+          },
+          {
+            "lessonId": "les-styling-page",
+            "title": "Styling Complete Websites",
+            "contentBody": "Styling a complete web page involves combining typography, colors, borders, and layout techniques to create a cohesive and professional user interface. A standard styling workflow starts by defining global variables or reset rules at the top of the stylesheet. A CSS reset or normalization removes browser-default margins and paddings, ensuring consistent rendering across different browsers. Next, developers style typography by selecting readable font families, establishing a clear type hierarchy, and adjusting line heights for readability. The CSS Box Model is fundamental to this stage. Every element in HTML is represented as a rectangular box consisting of content, padding, border, and margin. Content is the actual text or image, padding is the space between the content and the border, the border surrounds the padding, and the margin is the outer space separating the element from others. Controlling these values is key to alignment and white space. Additionally, modern CSS features like variables (custom properties) enable developers to define color schemes and layout tokens that can be reused throughout the stylesheet, making updates simple. Transition effects and hover states can also be added to links and buttons to provide visual feedback. By applying these design principles systematically, developers transform basic HTML structures into polished, functional web interfaces that are clean, engaging, and easy to navigate.",
+            "learningObjectives": [
+              "Explain the four components of the CSS Box Model",
+              "Reset default browser styles to build consistent layouts",
+              "Apply basic hover and transition effects to elements"
+            ],
+            "estimatedTime": "35 minutes",
+            "durationMins": 35,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Design a Styled Card component",
+                "taskDescription": "Use HTML and CSS to create a product card component. Apply custom margins, padding, a subtle border-radius, background color, and a scale transition on hover.",
+                "taskType": "Practice",
+                "category": "Practice",
+                "xp": 25,
+                "status": "draft"
+              }
+            ]
+          }
+        ],
+        "quiz": {
+          "quizId": "quiz-css-basics",
+          "title": "CSS Fundamentals Quiz",
+          "passingScore": 80,
+          "status": "draft",
+          "questions": [
+            {
+              "questionText": "What does the 'C' in CSS stand for?",
+              "options": [
+                "Creative",
+                "Complex",
+                "Cascading",
+                "Computer"
+              ],
+              "correctAnswer": "Cascading",
+              "correctIndex": 2,
+              "explanation": "CSS stands for Cascading Style Sheets. The word 'Cascading' refers to the rules determining which style takes precedence when multiple rules apply.",
+              "status": "draft"
+            },
+            {
+              "questionText": "In the CSS Box Model, what is the layer located between the padding and the margin?",
+              "options": [
+                "Content",
+                "Border",
+                "Outline",
+                "Space"
+              ],
+              "correctAnswer": "Border",
+              "correctIndex": 1,
+              "explanation": "The order of the CSS Box Model from inside out is: Content, Padding, Border, and Margin. Thus, the border sits between padding and margin.",
+              "status": "draft"
+            },
+            {
+              "questionText": "Which selector target is best used for applying a flex layout in a one-dimensional row?",
+              "options": [
+                "display: grid;",
+                "display: block;",
+                "display: inline-flex;",
+                "display: flex;"
+              ],
+              "correctAnswer": "display: flex;",
+              "correctIndex": 3,
+              "explanation": "The standard Flexbox container is initialized using 'display: flex;'. 'display: grid;' starts a two-dimensional layout.",
+              "status": "draft"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

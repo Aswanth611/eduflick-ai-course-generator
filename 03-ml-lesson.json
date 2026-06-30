@@ -1,0 +1,59 @@
+{
+  "userPrompt": "Create a standalone machine learning lesson on Introduction to Supervised Learning with exactly 2 reading tasks, explaining training data, labels, features, classification, regression, and real-world examples.",
+  "generatedCourse": {
+    "courseId": "course-ml-intro",
+    "title": "Machine Learning Foundations",
+    "description": "An introductory course on the core concepts of Machine Learning, starting with the fundamentals of supervised learning models.",
+    "category": "Data Science",
+    "difficultyLevel": "Beginner",
+    "duration": "1 week",
+    "durationDays": 7,
+    "status": "draft",
+    "modules": [
+      {
+        "moduleId": "mod-ml-basics",
+        "title": "Introduction to Machine Learning",
+        "description": "Learn the basics of how algorithms learn from data to make predictions.",
+        "order": 1,
+        "accessType": "free",
+        "tier": "free",
+        "status": "draft",
+        "lessons": [
+          {
+            "lessonId": "les-supervised-learning",
+            "title": "Introduction to Supervised Learning",
+            "contentBody": "Supervised learning is a primary subfield of machine learning where an algorithm learns a mapping from input variables to an output variable using labeled training data. The term 'supervised' comes from the analogy of a teacher supervising the learning process. The training data consists of historical input-output pairs. The inputs are represented as features, which are the individual measurable properties or characteristics of the data being analyzed (such as the size and number of bedrooms of a house). The corresponding output is the label, which represents the ground-truth target we want the model to predict (such as the actual sale price of the house). During training, the algorithm analyzes these features and labels from historical data to discover patterns and mathematical relationships, adjusting its internal parameters to minimize prediction errors.\n\nSupervised learning tasks are broadly divided into two main categories: classification and regression. In a classification task, the model's objective is to predict a discrete, categorical label. A classic real-world example is email spam filtering, where the input features (such as key phrases in the email body) are used to classify the message as either 'spam' or 'not spam'. Other classification examples include handwriting recognition and medical diagnosis. In contrast, a regression task involves predicting a continuous, numerical value. For instance, predicting house prices based on features like location and square footage is a regression problem, as the output is a continuous number. Similarly, stock price forecasting and temperature prediction are regression tasks. By training on historical data with known outcomes, supervised learning models generalize these learned patterns to make highly accurate predictions on new, unseen data, forming the backbone of modern predictive applications.",
+            "learningObjectives": [
+              "Define supervised learning and explain the role of training data",
+              "Differentiate between features and labels in a dataset",
+              "Compare classification and regression tasks and identify real-world examples of each"
+            ],
+            "estimatedTime": "15 minutes",
+            "durationMins": 15,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Read Introduction to Machine Learning",
+                "taskDescription": "Read chapter 1 of the recommended textbook on machine learning, focusing on the distinction between supervised and unsupervised learning.",
+                "taskType": "Reading",
+                "category": "Reading",
+                "xp": 10,
+                "status": "draft"
+              },
+              {
+                "taskTitle": "Research Real-World Classification Cases",
+                "taskDescription": "Read the provided article on how email servers use Naive Bayes classification to filter spam messages in real-time.",
+                "taskType": "Reading",
+                "category": "Reading",
+                "xp": 10,
+                "status": "draft"
+              }
+            ],
+            "quiz": null
+          }
+        ],
+        "quiz": null
+      }
+    ]
+  }
+}

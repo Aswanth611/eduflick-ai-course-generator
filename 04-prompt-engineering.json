@@ -1,0 +1,323 @@
+{
+  "userPrompt": "Create a 2-module Prompt Engineering course with exactly 4 lessons per module. Include detailed lessons, quizzes, and coding tasks for each module. Module 1 should cover Prompt Engineering Fundamentals and Module 2 should cover Advanced Prompt Engineering.",
+  "generatedCourse": {
+    "courseId": "course-prompt-eng",
+    "title": "Mastering Prompt Engineering for LLMs",
+    "description": "Learn the art and science of communicating with Large Language Models. This course covers everything from basic instruction writing to advanced workflows and building LLM-backed applications.",
+    "category": "Artificial Intelligence",
+    "difficultyLevel": "Intermediate",
+    "duration": "2 weeks",
+    "durationDays": 14,
+    "status": "draft",
+    "modules": [
+      {
+        "moduleId": "mod-prompt-fundamentals",
+        "title": "Prompt Engineering Fundamentals",
+        "description": "Learn the essential principles of designing effective prompts, managing context, and guiding AI outputs.",
+        "order": 1,
+        "accessType": "free",
+        "tier": "free",
+        "status": "draft",
+        "lessons": [
+          {
+            "lessonId": "les-understanding-prompts",
+            "title": "Understanding AI Prompts",
+            "contentBody": "An AI prompt is any input text, question, code snippet, or set of instructions provided to a Large Language Model (LLM) to guide its response and determine its output. Understanding how LLMs process these prompts is fundamental to prompt engineering. Modern LLMs are trained on vast datasets of web text and use complex probabilistic calculations to predict the most likely next word or token in a sequence. They do not comprehend information or possess consciousness the way humans do; instead, they recognize patterns, associations, and semantic links. A prompt acts as a starting context, steering the model's probabilistic pathways toward generating relevant, coherent outputs. The quality, tone, and correctness of an LLM's response depend directly on the structure, clarity, and specific details of the prompt. Small changes in phrasing can lead to vastly different results, a phenomenon known as prompt sensitivity. Prompt engineering is the practice of structured input design to maximize the accuracy, safety, and utility of LLM outputs. By learning how prompts function under the hood, developers can unlock the true capabilities of AI models for automated writing, translation, summarization, logical reasoning, and programming. As LLMs become integrated into daily applications, prompt design serves as the primary user interface for directing AI behavior, making it a critical skill for modern software developers. Effective prompt design also reduces computational overhead by minimizing the iterations required to obtain a useful response.",
+            "learningObjectives": [
+              "Explain how Large Language Models generate text based on tokens and probability",
+              "Define the role of prompt engineering in software development",
+              "Describe the concept of prompt sensitivity and its impact on outputs"
+            ],
+            "estimatedTime": "15 minutes",
+            "durationMins": 15,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Analyze Prompt Variations",
+                "taskDescription": "Run the same question phrased in three different ways through an LLM and document the variations in its response lengths and styles.",
+                "taskType": "Practice",
+                "category": "Practice",
+                "xp": 10,
+                "status": "draft"
+              }
+            ],
+            "quiz": null
+          },
+          {
+            "lessonId": "les-writing-effective-instructions",
+            "title": "Writing Effective Instructions",
+            "contentBody": "Writing clear, unambiguous instructions is the most critical rule of prompt engineering. Since LLMs generate text based on probabilistic patterns rather than actual understanding, vague prompts often lead to generic, irrelevant, or hallucinated responses. To write clear instructions, you should specify the exact task you want the model to perform, the desired format of the output, and any constraints it must follow. For example, instead of asking the AI to 'write about solar energy,' a clear instruction would be: 'Write a 150-word summary explaining how photovoltaic cells convert sunlight into electricity, formatted in three bullet points, using beginner-friendly language.' This prompt defines the topic, length, format, and target audience. Additionally, it helps to use delimiters like triple backticks, HTML tags, or quotation marks to separate instructions from reference texts. This formatting prevents the model from getting confused about where the instructions end and the input data begins. Providing constraints, such as 'do not include external opinions' or 'write in a professional tone,' keeps the response focused. By reducing ambiguity, you guide the model's probability distribution toward the specific output you require, saving time and ensuring consistency. Ultimately, clear instructions form the foundation of any reliable prompt architecture in production systems, making responses highly predictable and robust across different runs. Without this clarity, models tend to drift, introducing irrelevant details or formatting errors that break downstream applications. Therefore, developers should always review their prompt syntax to eliminate double meanings and ensure the core task remains explicit.",
+            "learningObjectives": [
+              "Identify the components of a clear, structured instruction",
+              "Apply delimiters like triple backticks to segment prompts",
+              "Formulate negative and positive constraints to control model outputs"
+            ],
+            "estimatedTime": "20 minutes",
+            "durationMins": 20,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Refine a Vague Prompt",
+                "taskDescription": "Take the prompt 'Write about coding' and rewrite it to include constraints, a specific format, and target audience rules.",
+                "taskType": "Coding",
+                "category": "Coding",
+                "xp": 15,
+                "status": "draft"
+              }
+            ],
+            "quiz": null
+          },
+          {
+            "lessonId": "les-role-context-prompting",
+            "title": "Role and Context Prompting",
+            "contentBody": "Role prompting is a technique where you instruct the LLM to adopt a specific persona or act as a particular professional before executing a task. By assigning a role, you narrow down the model's operational context, steering its vocabulary, tone, and perspective toward a specific domain. For instance, prompting a model to 'Act as a senior software architect' will produce a highly technical, structured response focusing on design patterns, scalability, and security. Conversely, instructing it to 'Act as a middle school science teacher' will yield simple analogies and enthusiastic language suitable for children. Providing context is equally important. Context gives the model background information about the scenario, target audience, or database constraints. When you combine role prompting with detailed context, you create a rich environment for the model to generate highly tailored responses. For example, a prompt starting with 'You are a customer support agent. A client is angry because their package was delayed by three days. Write a polite apology email offering a refund,' gives the model a clear identity, a specific problem, and a desired outcome. This method ensures that the model accesses the relevant semantic relationships within its training data to produce a professional and contextually appropriate draft. Furthermore, it helps avoid tone mismatches that can alienate users. By explicitly defining who the AI is representing and what the surrounding circumstances are, you establish boundaries that guide the generation toward the desired standard of communication without needing custom training.",
+            "learningObjectives": [
+              "Apply role prompting to establish tone, vocabulary, and expertise",
+              "Construct contextually rich prompts for domain-specific tasks",
+              "Evaluate the difference in output quality when using persona-based prompts"
+            ],
+            "estimatedTime": "20 minutes",
+            "durationMins": 20,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Design Persona Templates",
+                "taskDescription": "Write two prompts asking for the same explanation of 'recursion'—one acting as a pirate, and one acting as a CS professor. Compare the results.",
+                "taskType": "Practice",
+                "category": "Practice",
+                "xp": 15,
+                "status": "draft"
+              }
+            ],
+            "quiz": null
+          },
+          {
+            "lessonId": "les-improving-responses",
+            "title": "Improving AI Responses",
+            "contentBody": "Improving and refining AI responses is an iterative process. Often, the first prompt does not yield the perfect output. Prompt engineering requires analyzing the model's mistakes and adjusting the prompt systematically to correct them. Common issues include wordiness, incorrect assumptions, or failure to follow constraints. To improve responses, you can use feedback loops, where you feed the model's output back to it with instructions for improvement, or you can rewrite the original prompt to add stricter guidelines. For example, if a model's summary is too technical, you can revise the prompt to include a negative constraint like 'Avoid using jargon such as optimization or parameterization, and explain terms in parenthetical statements.' Another powerful technique is formatting constraints. Instructing the model to output in JSON, CSV, or Markdown tables ensures that the data is structured and ready for programmatic ingestion. Testing different variations of a prompt, measuring their success, and analyzing where the model deviates from expectations allows developers to build robust prompts. This iterative optimization cycle is essential for maintaining high-quality, production-ready outputs across varying input scenarios, ensuring the system remains stable over time. By constantly refining prompts based on real-world test results, developers can systematically eliminate hallucination risks. It is best to keep a version-controlled test suite of prompts to compare output quality across different model versions as updates are rolled out by AI providers.",
+            "learningObjectives": [
+              "Apply iterative refinement to debug incorrect model behaviors",
+              "Structure prompts to enforce structured data outputs like JSON",
+              "Use negative constraints to eliminate unwanted elements from responses"
+            ],
+            "estimatedTime": "25 minutes",
+            "durationMins": 25,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Write a JSON Schema Prompt",
+                "taskDescription": "Draft a prompt that forces the LLM to output a list of 3 books in a strict JSON format with keys: 'title', 'author', and 'year'. Ensure it outputs only raw JSON.",
+                "taskType": "Coding",
+                "category": "Coding",
+                "xp": 20,
+                "status": "draft"
+              }
+            ],
+            "quiz": null
+          }
+        ],
+        "quiz": {
+          "quizId": "quiz-prompt-basics",
+          "title": "Prompt Fundamentals Quiz",
+          "passingScore": 80,
+          "status": "draft",
+          "questions": [
+            {
+              "questionText": "What does 'prompt sensitivity' refer to in Large Language Models?",
+              "options": [
+                "The model's ability to identify emotionally sensitive content.",
+                "The phenomenon where small changes in prompt phrasing lead to vastly different outputs.",
+                "The time delay before a model generates a response to a long instruction.",
+                "The character limit imposed on inputs by LLM API providers."
+              ],
+              "correctAnswer": "The phenomenon where small changes in prompt phrasing lead to vastly different outputs.",
+              "correctIndex": 1,
+              "explanation": "Prompt sensitivity refers to the fact that even minor alterations in prompt wording or structure can significantly affect the output style and correctness.",
+              "status": "draft"
+            },
+            {
+              "questionText": "Why are delimiters (like triple backticks or XML tags) recommended in prompt engineering?",
+              "options": [
+                "They increase the speed of token generation by the model.",
+                "They prevent the model from parsing code examples.",
+                "They clearly separate the instructions from input data, preventing injection issues.",
+                "They are required by the compiler to parse the markdown syntax."
+              ],
+              "correctAnswer": "They clearly separate the instructions from input data, preventing injection issues.",
+              "correctIndex": 2,
+              "explanation": "Delimiters help the model isolate which text represents the core instructions and which text is raw content to be processed, improving formatting accuracy.",
+              "status": "draft"
+            },
+            {
+              "questionText": "What is the primary benefit of role prompting?",
+              "options": [
+                "It bypasses safety filters of the model.",
+                "It establishes a domain-specific context, vocabulary, and perspective for the output.",
+                "It decreases the API billing cost by reducing token counts.",
+                "It forces the model to run faster."
+              ],
+              "correctAnswer": "It establishes a domain-specific context, vocabulary, and perspective for the output.",
+              "correctIndex": 1,
+              "explanation": "By assigning a persona, you guide the LLM's probability patterns toward a specific style, language complexity, and professional standard.",
+              "status": "draft"
+            }
+          ]
+        }
+      },
+      {
+        "moduleId": "mod-prompt-advanced",
+        "title": "Advanced Prompt Engineering",
+        "description": "Unlock complex reasoning, zero-shot/few-shot learning, and structured pipeline designs.",
+        "order": 2,
+        "accessType": "premium",
+        "tier": "premium",
+        "status": "draft",
+        "lessons": [
+          {
+            "lessonId": "les-few-shot-prompting",
+            "title": "Few-Shot Prompting",
+            "contentBody": "Few-shot prompting is a technique where you provide the Large Language Model with a few examples of the desired input and output mapping within the prompt itself. This allows the model to learn the pattern, format, and style of the output dynamically before processing the actual request. Few-shot learning contrasts with zero-shot prompting, where the model is given an instruction without any examples. Few-shot prompting is highly effective for tasks that are difficult to describe using rules alone, such as sentiment classification, style transfer, or complex text transformations. For example, if you want a model to convert informal sentences into polite business emails, you can provide three examples of informal inputs followed by their formal translations. The model analyzes these pairs, grasps the underlying transformation rule, and applies it to the final, unseen input. When designing few-shot examples, it is important to ensure consistency in formatting (e.g., using labels like 'Input:' and 'Output:'), select representative examples, and avoid introducing bias that might lead the model to repeat specific example phrases instead of generalizing the pattern. Properly designed few-shot prompts dramatically reduce classification errors without needing fine-tuning. This approach saves significant developer time compared to traditional machine learning training processes. It allows for rapid prototyping and deployment of highly custom text processors that can adapt to changing style guides or formatting changes in real-time.",
+            "learningObjectives": [
+              "Differentiate between zero-shot, one-shot, and few-shot prompting",
+              "Construct structured few-shot examples for text classification tasks",
+              "Identify potential pitfalls such as pattern bias in few-shot design"
+            ],
+            "estimatedTime": "20 minutes",
+            "durationMins": 20,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Write a Sentiment Few-Shot Prompt",
+                "taskDescription": "Create a few-shot prompt that classifies complex customer feedback into positive, negative, or neutral. Provide three diverse examples.",
+                "taskType": "Coding",
+                "category": "Coding",
+                "xp": 20,
+                "status": "draft"
+              }
+            ],
+            "quiz": null
+          },
+          {
+            "lessonId": "les-chain-based-prompt-techniques",
+            "title": "Chain-Based Prompt Techniques",
+            "contentBody": "Chain of Thought (CoT) prompting is an advanced technique that encourages Large Language Models to decompose complex, multi-step problems into smaller, sequential steps before producing a final answer. LLMs are prone to logical errors when forced to answer math, logic, or reasoning questions immediately, as they predict the next token without any forward planning. By prompting the model to 'think step-by-step' or providing examples that demonstrate intermediate reasoning, we allow the model to construct a logical chain of logic. For instance, in a math word problem, rather than directly outputting the final number, a CoT prompt guides the model to write out each equation and arithmetic step. This intermediate text acts as a form of working memory, helping the model maintain logical consistency throughout its generation. Research shows that CoT prompting significantly improves performance on reasoning benchmarks, coding tasks, and multi-step decision-making processes. It is especially useful in debugging code, analyzing legal contracts, or performing complex financial calculations, where a minor error in the intermediate logic would completely invalidate the final output. In production systems, triggering CoT is often done by appending 'Let's think step-by-step' to the system prompt. This simple addition forces the model to slow down its output path and map its logic, leading to massive improvements in accuracy. For complex business scenarios, combining CoT with explicit formatting instructions ensures that the reasoning process remains clean, readable, and structured for end-line audits.",
+            "learningObjectives": [
+              "Explain why models make reasoning errors when forced to respond immediately",
+              "Write a Chain of Thought prompt using the 'think step-by-step' trigger phrase",
+              "Evaluate when to apply CoT prompting over standard zero-shot instructions"
+            ],
+            "estimatedTime": "20 minutes",
+            "durationMins": 20,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Design a Logic Reasoning Prompt",
+                "taskDescription": "Write a prompt that solves a complex logic puzzle. Incorporate step-by-step reasoning instructions and verify if it prevents logical errors.",
+                "taskType": "Coding",
+                "category": "Coding",
+                "xp": 20,
+                "status": "draft"
+              }
+            ],
+            "quiz": null
+          },
+          {
+            "lessonId": "les-workflow-design",
+            "title": "AI Workflow Design",
+            "contentBody": "AI workflow design is the process of combining multiple prompts and model calls into a structured sequence or pipeline to automate complex business tasks. While a single prompt can summarize an article or write a short script, complex operations—such as writing a software feature, conducting market research, or generating a legal brief—require multiple steps. Designing an AI workflow involves decomposing a large task into smaller, specialized sub-tasks, each handled by a dedicated prompt. For instance, a content generation workflow might start with a research prompt that gathers facts, followed by an outline generator prompt, then a draft writing prompt, and finally a proofreading and formatting prompt. The output of one prompt becomes the input for the next. This modular approach improves quality, as each prompt is optimized for a specific task and operates within a focused context window. Furthermore, it allows developers to insert programmatic checks, human-in-the-loop reviews, or external database queries between steps. By structuring AI interactions into workflows, organizations build reliable, scalable systems that perform complex work with high precision, ensuring that failure modes are isolated and corrected immediately. Workflows also allow different steps to use different, cost-effective models depending on complexity. For example, a cheap model can handle simple classification steps, while a more expensive model is reserved for final draft generation, optimizing resource utilization.",
+            "learningObjectives": [
+              "Deconstruct a complex task into individual, pipelineable prompt operations",
+              "Explain the benefits of modular prompt engineering over long single prompts",
+              "Outline a sequential prompt pipeline for automated content generation"
+            ],
+            "estimatedTime": "25 minutes",
+            "durationMins": 25,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Decompose a Writing Workflow",
+                "taskDescription": "Design the workflow schema for writing a technical blog post. List the input/output models for three distinct prompt steps.",
+                "taskType": "Practice",
+                "category": "Practice",
+                "xp": 25,
+                "status": "draft"
+              }
+            ],
+            "quiz": null
+          },
+          {
+            "lessonId": "les-building-apps",
+            "title": "Building AI Applications",
+            "contentBody": "Building AI applications involves integrating Large Language Models into software systems using APIs and orchestration frameworks. Developers use libraries like LangChain or Semantic Kernel to manage prompt templates, handle user inputs dynamically, and chain multiple model requests. A key challenge in building production AI applications is handling the non-deterministic nature of LLM outputs. To resolve this, developers use schema enforcement techniques, instructing the model to output data in structured formats like JSON, which can then be parsed and validated programmatically. Additionally, applications often require connection to external data sources to provide relevant answers, a pattern known as Retrieval-Augmented Generation (RAG). RAG systems search a database for relevant documents matching the user's query and inject them into the prompt context, allowing the LLM to answer questions about private or real-time data without retraining. Developers must also implement monitoring, logging, and evaluation pipelines to track token usage, response times, and model accuracy, ensuring that the AI application remains cost-effective, performant, and safe for end users in enterprise settings. Over time, these applications can be adjusted to automatically log errors and feed back failed prompts for developer review, creating a continuous improvement cycle. This ensures that as user behaviors shift, the underlying prompt architectures can adapt dynamically to meet new operational demands.",
+            "learningObjectives": [
+              "Explain the architecture of a Retrieval-Augmented Generation (RAG) system",
+              "Use JSON schemas to enforce structural guarantees on API responses",
+              "Identify the purpose of orchestration frameworks like LangChain"
+            ],
+            "estimatedTime": "30 minutes",
+            "durationMins": 30,
+            "status": "draft",
+            "tasks": [
+              {
+                "taskTitle": "Build a RAG Prompt Template",
+                "taskDescription": "Write a mock prompt template that dynamically accepts {user_question} and {retrieved_context} placeholders, enforcing that answers only use retrieved data.",
+                "taskType": "Coding",
+                "category": "Coding",
+                "xp": 30,
+                "status": "draft"
+              }
+            ],
+            "quiz": null
+          }
+        ],
+        "quiz": {
+          "quizId": "quiz-prompt-advanced",
+          "title": "Advanced Prompting Quiz",
+          "passingScore": 80,
+          "status": "draft",
+          "questions": [
+            {
+              "questionText": "Which phrase is typically used to enable zero-shot Chain of Thought reasoning?",
+              "options": [
+                "Provide a direct answer only.",
+                "Analyze this using a few-shot format.",
+                "Let's think step-by-step.",
+                "Output the results in a JSON array."
+              ],
+              "correctAnswer": "Let's think step-by-step.",
+              "correctIndex": 2,
+              "explanation": "The phrase 'Let's think step-by-step' acts as a standard trigger that instructs LLMs to generate intermediate logic states before outputting the final conclusion.",
+              "status": "draft"
+            },
+            {
+              "questionText": "What distinguishes few-shot prompting from zero-shot prompting?",
+              "options": [
+                "Few-shot prompting uses fewer tokens overall.",
+                "Few-shot prompting provides example input-output pairs inside the prompt.",
+                "Zero-shot prompting is only used for numerical calculation tasks.",
+                "Few-shot prompting requires retraining the model's neural weights."
+              ],
+              "correctAnswer": "Few-shot prompting provides example input-output pairs inside the prompt.",
+              "correctIndex": 1,
+              "explanation": "Few-shot prompting includes one or more concrete examples of how the input should be converted to output, guiding the model's generation style by template.",
+              "status": "draft"
+            },
+            {
+              "questionText": "What does RAG stand for in the context of building LLM applications?",
+              "options": [
+                "Retrieval-Augmented Generation",
+                "Recursive-Algorithmic Grading",
+                "Role-Assigned Guidance",
+                "Refined-Application Gateway"
+              ],
+              "correctAnswer": "Retrieval-Augmented Generation",
+              "correctIndex": 0,
+              "explanation": "RAG stands for Retrieval-Augmented Generation. It is a design pattern that fetches external relevant context and feeds it to the LLM to generate grounded answers.",
+              "status": "draft"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
